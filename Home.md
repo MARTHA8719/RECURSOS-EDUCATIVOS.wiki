@@ -1,3 +1,2 @@
-[RECURSOS EDUCATIVOS](http://recursostic.educacion.es/multidisciplinar/wikididactica/index.php/P%C3%A1gina_Principal)Welcome to the RECURSOS-EDUCATIVOS wiki!
-
-[CUESTIONARIOS](https://www.proprofs.com/quiz-school/ugc/story.php?title=timed-quiz-template_1176z)
+https://new.edmodo.com/?language=es
+https://webdelmaestrocmf.com/portal/manual-completo-de-edmodo-la-plataforma-que-te-permite-crear-cursos-virtuales-compartir-analizar-evaluar-motivar-y-mucho-mas/
